@@ -1,0 +1,36 @@
+# Resources
+
+## Backend Resources
+
+- [Hussein Nasser - Playlists](https://www.youtube.com/@hnasr/playlists)
+- [Sriniously - Playlists](https://www.youtube.com/@sriniously/playlists)
+
+## System Design Resources
+
+(General Links)
+- [System Design but Simple](https://www.systemdesignbutsimple.com/)
+- [System Design Primer](https://github.com/donnemartin/system-design-primer)
+- [System Design 101 - ByteByteGo](https://github.com/ByteByteGoHq/system-design-101)
+
+(Videos)
+- [Caleb Curry - System Design Playlist](https://www.youtube.com/playlist?list=PL_c9BZzLwBRLSs6x50D5WIH76VCUxJs9E)
+- [System Design Lab - Scaling 100 to 100M Users](https://www.youtube.com/watch?v=fwVGulYwlak)
+
+## Go Resources
+
+(General Links)
+- [Official Go Documentation](https://go.dev/doc/)
+- [Learn X in Y Minutes: Go](https://learnxinyminutes.com/go/)
+- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests)
+- [Taffer/learn-some-go](https://codeberg.org/Taffer/learn-some-go)
+	- [Golang for Python Programmers](https://golang-for-python-programmers.readthedocs.io/en/latest/)
+	- [Golang for C Programmers](https://go.dev/talks/2012/goforc.slide#1)
+- [Go 101 - @zigo_101](https://go101.org/)
+- [Dave Cheney - Category/Golang](https://dave.cheney.net/category/golang)
+
+(Videos)
+- [Go Programming - TechWithTim](https://www.youtube.com/watch?v=V-lI7AmusGs)
+
+(Courses)
+- [Go - Complete Coure on Go (Golang) w/Bogdan Stashchuk](https://learning.oreilly.com/course/go-complete/9781806705856/)
+- [Ultimate Go Programming, Second Edition w/William Kennedy](https://learning.oreilly.com/course/ultimate-go-programming/9780135261651/)

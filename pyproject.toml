@@ -1,0 +1,11 @@
+[project]
+name = "bci-docs"
+version = "1.0.0"
+description = "Documentation site for BitCat Interactive."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "click>=8.3.1",
+    "cryptography>=50.0.1",
+    "zensical>=0.0.53",
+]
