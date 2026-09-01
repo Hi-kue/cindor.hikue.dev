@@ -20,6 +20,7 @@
 
 (General Links)
 - [Official Go Documentation](https://go.dev/doc/)
+- [Learn Go By Examples](https://gobyexample.com/)
 - [Learn X in Y Minutes: Go](https://learnxinyminutes.com/go/)
 - [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests)
 - [Taffer/learn-some-go](https://codeberg.org/Taffer/learn-some-go)
@@ -34,3 +35,6 @@
 (Courses)
 - [Go - Complete Coure on Go (Golang) w/Bogdan Stashchuk](https://learning.oreilly.com/course/go-complete/9781806705856/)
 - [Ultimate Go Programming, Second Edition w/William Kennedy](https://learning.oreilly.com/course/ultimate-go-programming/9780135261651/)
+
+(Books)
+- [Collection of Books on Go Lang](https://github.com/irezaul/go-life)
