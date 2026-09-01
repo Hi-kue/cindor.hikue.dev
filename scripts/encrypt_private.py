@@ -187,7 +187,7 @@ def main(is_check: bool) -> None:
     if not password:
         if is_check:
             raise SystemExit(
-                f"ERROR: {PASSWORD_ENV} unset but {len(pages)} private page(s) exist — refusing to publish plaintext"
+                f"ERROR: {PASSWORD_ENV} unset but {len(pages)} private page(s) exist; Refusing to publish plaintext"
             )
         print(
             f"WARN: {PASSWORD_ENV} unset; leaving {len(pages)} private page(s) plaintext (local preview only)"

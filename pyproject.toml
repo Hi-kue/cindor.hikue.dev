@@ -1,7 +1,7 @@
 [project]
-name = "bci-docs"
+name = "cindor-docs"
 version = "1.0.0"
-description = "Documentation site for BitCat Interactive."
+description = "Official documentation and learning reference for Cindor."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
