@@ -12,7 +12,7 @@ tags:
   - cindor-docs
 ---
 
-![Cindor Docs Logo](./core/assets/favicon.svg)
+![Cindor Docs Logo](./core/assets/images/cindor-pixel.png)
 
 !!! info
     This documentation site is a work in progress. Cindor Docs is
