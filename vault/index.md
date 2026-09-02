@@ -14,13 +14,12 @@ tags:
 
 ![Cindor Docs Logo](./core/assets/images/cindor-pixel.png)
 
-!!! info
-    This documentation site is a work in progress. Cindor Docs is
-    also under active development. Content here may change as we ship
-    updates, rework guides, or reorganize how we present things. If
-    something is missing, it is probably because we have not shipped it
-    yet or have not gotten around to writing up documentation for it. Please
-    check back later, or keep an eye out on any changelog items!
+> [!NOTE]
+>   This documentation site is a work in progress. Content here may change as we ship
+>   updates, rework guides, or reorganize how we present things. If
+>   something is missing, it is probably because we have not shipped it
+>   yet or have not gotten around to writing up documentation for it. Please
+>   check back later, or keep an eye on the changelogs!
 
 # Cindor Docs
 
@@ -28,14 +27,15 @@ Welcome to the official documentation vault for Cindor Docs! This is where we ke
 write about backend engineering, system design, and Go. Cindor Docs is a knowledge base built for
 people learning these topics, from fundamentals all the way to production-grade understanding.
 
-We document three areas with plans to add more. For backend engineering, we document core concepts
-that are mostly learnt from channels such as [Sriniously (YouTube)](https://www.youtube.com/@sriniously)
-and other sources found within our global [RESOURCE.md](../RESOURCE.md). For system design, we find and
-document roadmaps with working examples that break down complex system design theory into understandable,
-bite-sized guides. For Go, we write guides centred on the language itself, its standard library, and working
-code that follows idiomatic best practices.
+We document three areas with plans to add more: 
+ - For backend engineering, we document core concepts
+   that we mostly learned from channels such as [Sriniously (YouTube)](https://www.youtube.com/@sriniously)
+   and other sources found in our global [RESOURCE.md](../RESOURCE.md). 
+ - For system design, we find and document roadmaps with working examples that break down complex system design theory into understandable, bite-sized guides. 
+ - For Go, we write guides centered on the language itself, its standard library, and working
+   code that follows idiomatic best practices.
 
-With that being said, if you are looking for release notes, setup guides, learning roadmaps or anything else
+With that said, if you are looking for release notes, setup guides, learning roadmaps or anything else
 we have documented it will live here.
 
 ---
@@ -49,14 +49,14 @@ Here are the root folders that will exist no matter what we work on in the futur
 	- One or multiple folders per topic. Each folder will have overviews, learning guides, and their own
 	  changelog folder.
 - **System Design (`/system-design`):** 
-	- One or multiple folders per topic. Each folder will have roadmaps,worked examples, and their own
+	- One or multiple folders per topic. Each folder will have roadmaps, worked examples, and their own
 	  changelog folder.
 - **Go (`/go`):**
 	- One or multiple folders per topic. Each folder will have language guides, patterns, and their own
 	  changelog folder.
 
 As we continue to develop our learning material, you may notice that active work on certain topics occasionally
-slows down or pauses. When a topic is deprioritized or retired, we will update its changelog and keep the content
+slows down or pauses. When a topic has been deprioritized or retired, we will update its changelog and keep the content
 available for reference. While we strive to drive every topic toward a solid state, the reality of development
 requires us to manage our resources carefully.
 

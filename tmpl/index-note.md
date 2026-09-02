@@ -19,7 +19,7 @@ hide:
 
 ## Summary
 
-This page serves as a main index file for `[Section]` section. It provides a high-level overview and acts as a directory to all the notes and sub-topics contained within this section.
+This page serves as the main index file for `[Section]` section. It provides a high-level overview and acts as a directory to all the notes and sub-topics contained within this section.
 
 ## Purpose & Scope
 
@@ -31,7 +31,7 @@ The purpose/goal of this collection is to create a structured body of knowledge 
 
 ## Recommended Sub-Topics/Sections
 
-While you are free to explore the entire section, here are a few of the selected hand-picked notes and documents that provide a good introduction to getting started with this section:
+While you are free to explore the entire section, here are a few hand-picked notes and documents that provide a good introduction to getting started with this section:
 
 - **[[A Foundational Note]]**: This note covers the basics and is the best place to begin. It establishes the vocabulary and core principles used elsewhere. 
 - **[[An Interesting Case Study]]**: A practical application of the concepts discussed here, showing them in a real-world context.

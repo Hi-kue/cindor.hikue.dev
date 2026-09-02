@@ -7,19 +7,18 @@
 > Documentation, roadmaps, and learning guides for backend, system design, and Go.
 
 > [!NOTE]
-> Cindor Docs is actively in development, and the content on this site is
+> Cindor Docs is actively under development, and the content is
 > a work in progress. In addition to the learning material itself, the
-> site tracks the state of the curriculum as it evolves, with changelogs
-> along the way.
+> site tracks the curriculum as it evolves, with changelogs.
 >
 > **NOTE**: All content on this documentation site is subject to change,
-> and as new guides and roadmaps are added or reworked, the information on
+> and as new guides and roadmaps can added or reworked, the information on
 > this site may change.
 
 ## About Cindor Docs
 
 Cindor Docs is a knowledge base built for people learning backend
-engineering, system design, and Go. Every guide, roadmap, and 
+engineering, system design, and Go. Every guide and roadmap 
 on this site exists to help learners go from fundamentals to
 production-grade understanding. The work is organized around
 a simple belief:
@@ -27,13 +26,15 @@ a simple belief:
 > **Clear, practical documentation makes hard topics learnable.**
 
 The content within this repository spans around three areas with plans
-to add more. For backend engineering, we document core concepts that
-are mostly learnt [Sriniously (YouTube)](https://www.youtube.com/@sriniously)
-and other channels found within our global [RESOURCE.md](RESOURCE.md).
-For sytem design, we find and document roadmaps with working examples on 
+to add more. 
+ - For backend engineering, we document core concepts that
+we learned from [Sriniously (YouTube)](https://www.youtube.com/@sriniously)
+and other channels found in our global [RESOURCE.md](RESOURCE.md).
+ - For system design, we find and document roadmaps with working examples on 
 concepts that break down complex system design theory in understandable
-bitesized guides; This can also be found within our global [RESOURCE.md](RESOURCE.md)
-file. For Go, we wrtie guides centred on the language itself, its standard
+bite-sized guides; This can be found in our global [RESOURCE.md](RESOURCE.md)
+file. 
+ - For Go, we write guides centered on the language itself, its standard
 library, and working code that follows idiomatic best practices.
 
 We are a small team that cares about accuracy and clarity. We ship content
@@ -63,7 +64,7 @@ the journey of learning these topics with the people who use this site.
 
 All documentation lives under a root `vault/` directory. Most of us use 
 [Obsidian](https://obsidian.md/) to write and organize our documentation. 
-Alongside this, we keep a folder structure that is organized per topic,
+Alongside this, we keep a folder structure organized per topic,
 whether it is a backend concept, a system design pattern, or a Go guide.
 
 Provided below is our recommended folder structure to follow:
@@ -96,8 +97,7 @@ vault/
 
 ## Changelogs & Updates Structure
 
-Every topic has its own `changelog/` folder. Inside each folder,
-there is a dated changelog file following the pattern:
+Every topic has its own `changelog/` folder, each containing a dated changelog file following the pattern:
 
 - `YYYY-MM-DD-changelog-<shortform>.md`
 
@@ -106,6 +106,6 @@ backend/http/changelog/
 └── [2026-08-11]-changelog-[http-guides].md
 ```
 
-Each changelog file follows the same pattern, that can be found
-in the [changelog template](tmpl/changelog-note.md) that is
+Each changelog file has the same pattern, following
+the [changelog template](tmpl/changelog-note.md) that is
 used as a starting point.
