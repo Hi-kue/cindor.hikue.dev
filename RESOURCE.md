@@ -5,6 +5,9 @@
 - [Hussein Nasser - Playlists](https://www.youtube.com/@hnasr/playlists)
 - [Sriniously - Playlists](https://www.youtube.com/@sriniously/playlists)
 
+(Roadmaps)
+- [Backend Developer - Roadmap](https://roadmap.sh/backend)
+
 ## System Design Resources
 
 (General Links)
@@ -15,6 +18,9 @@
 (Videos)
 - [Caleb Curry - System Design Playlist](https://www.youtube.com/playlist?list=PL_c9BZzLwBRLSs6x50D5WIH76VCUxJs9E)
 - [System Design Lab - Scaling 100 to 100M Users](https://www.youtube.com/watch?v=fwVGulYwlak)
+
+(Roadmaps)
+- [System Design - Roadmap](https://roadmap.sh/system-design)
 
 ## Go Resources
 
@@ -38,3 +44,6 @@
 
 (Books)
 - [Collection of Books on Go Lang](https://github.com/irezaul/go-life)
+
+(Roadmaps)
+- [Golang Developer - Roadmap](https://roadmap.sh/golang)
