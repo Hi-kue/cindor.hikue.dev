@@ -20,7 +20,7 @@ This page will serve as a structured reference for <% tp.file.title %> dated: <%
 
 > [!NOTE] Important
 > This note is a template for a doc note, it should be refactored to meet the needs of the
-> topic being introduced. Most documentation notes will not be the same as one another but
+> topic being introduced. Most documentation will not be the same as the other but
 > should follow the same structure.
 
 ### Key Points
