@@ -12,21 +12,21 @@
 # Commands: --deep | -d, --single | -s, --help | -h
 # *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../scripts" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$SCRIPT_DIR/logs.sh"
 
-GITKEEP_CONTENT=$(cat << EOF
+read -r -d '' GITKEEP_CONTENT <<'EOF' || true
 *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 .gitkeep
 
-This is a .gitkeep file. Its meant for git to
-pickup on folders that exist but don't have any
+This is a .gitkeep file. It's meant for git to
+pick up folders that exist but don't have any
 content within them. Please delete this file
 when you are working within the folder this
 file exists within.
 *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
 EOF
-)
+
 
 set -e
 
@@ -69,7 +69,7 @@ while [[ "$#" -gt 0 ]]; do
       target_dir="${2:-.}"
       target_dir="${target_dir//\\//}" # NOTE: Convert windows-style path to unix-style (cross-compat)
       info "Adding .gitkeep to all subdirectories in folder $2"
-      find "$target_dir" -type d -not -path '*/\.*' | while read -r sub_dir; do
+      find "$target_dir" -type d -not -name '.*' -not -path '*/.*' | while read -r sub_dir; do
           add_gitkeep "$sub_dir"
       done
       shift 2
@@ -87,6 +87,6 @@ while [[ "$#" -gt 0 ]]; do
       exit 1
       ;;
    esac
-done
 
-info "Done! This script has completed successfully, happy coding!"
+   info "Done! This script has completed successfully, happy coding!"
+done
