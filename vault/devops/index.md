@@ -23,20 +23,57 @@ hide:
 
 ## Summary
 
-This page serves as the main index file for `[Section]` section. It provides a high-level overview and acts as a directory to all the notes and sub-topics contained within this section.
+This page serves as the main index file for DevOps. DevOps is a process that
+combines development and operations to deliver software that has been built,
+tested, and deployed reliably. Alongside this, DevOps has 4 key principles (or
+known as pillars) that guide its practice. These 4 pillars are the following:
+
+- Culture;
+- Lean Product;
+- Architecture;
+- Technology.
+
+DevOps also has a set of functions, or capabilities, which include various practices
+within each function or across functions:
+
+- Continous Planning;
+- Continous Integration;
+- Continous Delivery;
+- Continous Operations;
+- Continous Quality;
+- Continous Security;
+- Continous Collaboration;
+- Continous Improvement.
 
 ## Purpose & Scope
 
-The purpose/goal of this collection is to create a structured body of knowledge around the topic(s) being covered. The scope includes but is not limited to the following:
+For this entire folder `/devops`, we will be looking into the DevOps process, from
+why it exists in the first place, to its principles and practices that govern how
+we shape and deliver software for users. The scope of this folder includes but is
+not limited to the following:
 
-- **Scope One (1)**: e.g., To explore the fundamental principles of...
-- **Scope Two (2)**: e.g., To document my learning process and experiments in...
-- **Scope Three (3)**: e.g., To serve as a practical reference or guide for...
+- **DevOps**: This includes the principles, practices, and functions that define the DevOps process.
+- **CI/CD**: This is a continuation of the DevOps process, focusing more on the tools and practices that support continuous integration and continuous deployment.
+- **Tools/Software**: This includes software like Ansible, Terraform, Jenkins, and more.
+- **Infrastructure as Code (IaC)**: This includes tools like Terraform and Ansible that allow you to define and manage infrastructure as code.
+- **Container Orchestration**: This includes tools like Kubernetes, Docker, Helm, and Podman that allow you to manage and deploy containers.
+- **Cloud Computing**: This includes a short introduction to cloud computing concepts, which goes over Digital Ocean, AWS, and Azure. Most concepts will be covered further in the folder `/system-design`.
+- **Monitoring and Observability**: This includes tools like Graphana, Prometheus,
+  and important concepts like logging, tracing, and metrics that should be monitored
+  and observed effectively.
+    - This is more of an extension to DevOps, but it's a highly sought out skillset.
 
 ## Recommended Sub-Topics/Sections
 
-While you are free to explore the entire section, here are a few hand-picked notes and documents that provide a good introduction to getting started with this section:
+!!! info
 
-- **[[A Foundational Note]]**: This note covers the basics and is the best place to begin. It establishes the vocabulary and core principles used elsewhere.
-- **[[An Interesting Case Study]]**: A practical application of the concepts discussed here, showing them in a real-world context.
-- **[[A Deep Dive Article]]**: For those who want to explore a specific, complex topic in more detail.
+    We recommend looking at the foundational notes first, before moving on to the
+    more complex topics that are often just deep dives of each respective tool for
+    DevOps!
+
+While you are free to explore sections of the folder `/devops`, here are a few picked
+notes and documents that provide a good introduction to getting started:
+
+- [Foundational Note](<>): This note covers X and Y.
+- [Foundational Note](<>): This note covers X and Y.
+- [Foundational Note](<>): This note covers X and Y.
