@@ -24,7 +24,7 @@ hide:
 ## Summary
 
 This page serves as the main index file for DevOps. DevOps is a process that
-combines development and operations to deliver software that has been built,
+combine development and operations to deliver software that has been built,
 tested, and deployed reliably. Alongside this, DevOps has 4 key principles (or
 known as pillars) that guide its practice. These 4 pillars are the following:
 
@@ -62,6 +62,94 @@ not limited to the following:
   and important concepts like logging, tracing, and metrics that should be monitored
   and observed effectively.
     - This is more of an extension to DevOps, but it's a highly sought out skillset.
+
+## Folder Structure
+
+The `/devops` folder is organized into sub-folders that go over each tool or concept in depth, along with some folders going deeper into specific tools. Here is a high level overview of the folder structure:
+
+```bash
+devops/
+├── index.md                    # You are here!
+├── changelog.md                # Changelog index file for all topics
+├── basics/
+│   └── <topic>/
+│       ├── index.md            # Topic overview/details, root
+│       └── changelogs/
+│           └── YYYY-MM-DD-changelog-<shortform>.md
+├── linux/
+│   └── <topic>/
+│       ├── index.md            # Topic overview/details, root
+│       └── changelogs/
+│           └── YYYY-MM-DD-changelog-<shortform>.md
+├── tools/
+│   └── <topic>/
+│       ├── index.md            # Topic overview/details, root
+│       └── changelogs/
+│           └── YYYY-MM-DD-changelog-<shortform>.md
+└── */...
+```
+
+Things that I need to take note of:
+
+- Ansible
+- Docker
+- Jenkins CI/CD
+- Github Actions CI/CD
+- Kubernetes
+- Terraform, Pulumi, OpenTofu
+- OpenShift
+- AWS
+- Azure
+
+I know there is a roadmap that I can use to learn DevOps, however the roadmap
+encourages you to learn a programming language first before moving onto the basics
+of DevOps.
+
+I know python somewhat, and I am learning go. These 2 languages should be more than
+enough to get started with DevOps. After this we would need to learn Bash scripting.
+Then understand the terminal moving along with Vim or Nano.
+
+I know Git, I know somewhat of Docker (docker compose yes, creating your own docker
+images no) and after this I would need to go into learning Networking before working
+towards learning Cloud Providers which include AWS or Azure.
+
+The flow is mapped out as follows:
+
+```bash
+Learn a Programming Language -> Python or Go
+|
+Learn Bash Scripting
+|
+Learn Terminal w/Vim or Nano
+|
+Learn Git (Already know this quite well)
+|
+Learn Networking -> FTP/SFTP, DNS, HTTP, HTTPS, SSL, TLS, SSH, OSI Model, etc
+|
+Learn Cloud Providers -> AWS, Azure
+|
+Learn Config Management -> Ansible
+|
+Learn Provisioning -> Terraform, Pulumi, OpenTofu
+|
+Learn CI/CD Tools -> Jenkins, GitHub Actions
+|
+Learn Logs Management -> Loki, ELK, Splunk
+|
+Learn Infra Monitoring -> Grafana, Prometheus, DataDog
+|
+Learn Secrets Management -> HashiCorp Vault, SOPs
+|
+Learn Container Orchestration -> Docker Swarm, GKE/EKS/AKS, Kubernetes, OpenShift
+|
+Learn Artifact Management -> Docker Registry, Helm, Artifactory
+|
+Learn GitOps -> ArgoCD
+|
+Learn Service Mesh -> Istio, Consul
+|
+Learn Cloud Design Patterns -> Availability, Data Management, Design and Implementation, Management and Monitoring
+```
 
 ## Recommended Sub-Topics/Sections
 
