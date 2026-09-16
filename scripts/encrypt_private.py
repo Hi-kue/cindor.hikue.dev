@@ -13,16 +13,53 @@ from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-# Testing Guide
+# README
+# *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
+# This script is used to encrypt private content for
+# private files and folders within the vault. For
+# zensical and mkdocs, they both don't have a solid
+# implementation for having private content that is
+# hidden from general view. There were some notable
+# reads on GitHub for this, but nothing solid after
+# looking around and trying to find a solution.
 #
-# In order to be able to test the password gate functionality
-# in production, you will need to try the following commands
-# in order:
+# The reads can be found here:
+# - https://github.com/mkdocs/mkdocs/issues/699
+# - https://github.com/squidfunk/mkdocs-material/discussions/5875
+#
+# Some of the other alternatives to setting up
+# privacy for zensical was using any authentication
+# system infront of your site, such as Cloudflare's
+# Zero Access, nginx .htpasswd, or other similar
+# systems (think Authentik or Keycloak). These all
+# will work, and are far better than this script but
+# for simplicity we've opted for this solution instead.
+#
+# No need to setup any authentication system for now,
+# unless you would like to add one for yourself in the
+# future as a replacement for this script.
+#
+# TESTING GUIDE
+# *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
+# In order to be able to test the password gate and
+# encryption in local environments, you will need to
+# try the following commands in order:
 #
 # export PRIVATE_CONTENT_PASSWORD=<PASSWORD HERE>
 # uv run zensical build --clean
 # uv run python scripts/encrypt_private.py --check
 # uv run python -m http.server 3001 --directory site
+#
+# NOTE: YOU MUST HAVE UV INSTALLED AND PROPERLY CONFIGURED
+# TO BE ABLE TO RUN THIS SCRIPT SUCCESSFULLY. IF YOU DON'T
+# HAVE UV INSTALLED, PLEASE REFER TO THE OFFICIAL UV GUIDE
+# FOR FURTHER INSTRUCTIONS OR USE YOUR OWN PACKAGE MANAGER:
+#
+# https://docs.astral.sh/uv/getting-started/installation/
+#
+# Current File: vaultools.py
+# *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
+
 
 PASSWORD_ENV = "PRIVATE_CONTENT_PASSWORD"
 ITERATIONS = 210_000

@@ -1,0 +1,9 @@
+*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=
+.gitkeep
+
+This is a .gitkeep file. It's meant for git to
+pick up folders that exist but don't have any
+content within them. Please delete this file
+when you are working within the folder this
+file exists within.
+*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=

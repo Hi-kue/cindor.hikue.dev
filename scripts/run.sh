@@ -5,7 +5,7 @@
 # This script is responsible for serving the documentation
 # site locally for development and testing purposes. When
 # executed, zensical will serve the documentation site on
-# a specific port (default: 3000 usually) and provide the 
+# a specific port (default: 3000 usually) and provide the
 # localhost url to access it alongside other relevant
 # pieces of information to the console.
 #
@@ -13,14 +13,14 @@
 # TO BE ABLE TO RUN THIS SCRIPT SUCCESSFULLY. IF YOU DON'T
 # HAVE UV INSTALLED, PLEASE REFER TO THE OFFICIAL UV GUIDE
 # FOR FURTHER INSTRUCTIONS:
-# 
+#
 # https://docs.astral.sh/uv/getting-started/installation/
 #
 # Current File: run.sh
 # Commands: N/A
 # *=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*=*
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../scripts" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 source "$SCRIPT_DIR/logs.sh"
 
 set -e
