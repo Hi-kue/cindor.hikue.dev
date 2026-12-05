@@ -7,3 +7,7 @@ __pycache__/
 .DS_Store
 docs/
 zoom/out
+.env
+.env.*
+!.env.sample
+.idea
