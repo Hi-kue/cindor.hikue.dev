@@ -1,3 +1,4 @@
 zensical
 cryptography
 click
+numpy
