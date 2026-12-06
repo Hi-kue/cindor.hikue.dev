@@ -10,4 +10,5 @@ zoom/out
 .env
 .env.*
 !.env.sample
-.idea
+.idea/
+locals/
