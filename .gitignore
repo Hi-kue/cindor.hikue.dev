@@ -12,3 +12,4 @@ zoom/out
 !.env.sample
 .idea/
 locals/
+.junie/
