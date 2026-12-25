@@ -157,5 +157,6 @@ When adding a new topic, simply follow the steps below:
 [Resources :lucide-folder-open:](https://codeberg.org/Cindor/cindor-docs/src/branch/main/RESOURCE.md){ .md-button .md-button--primary }
 [Changelog :lucide-clipboard-list:](changelog.md){ .md-button .md-button--primary }
 [Backend :lucide-server:](backend/){ .md-button .md-button--primary }
-[System Design :lucide-layers:](backend/){ .md-button .md-button--primary }
-[Golang :lucide-square-function:](backend/){ .md-button .md-button--primary }
+[System Design :lucide-layers:](system-design/){ .md-button .md-button--primary }
+[Golang :lucide-square-function:](languages/go/){ .md-button .md-button--primary }
+[C :lucide-cpu:](languages/c/){ .md-button .md-button--primary }

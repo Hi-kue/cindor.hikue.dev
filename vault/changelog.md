@@ -76,6 +76,36 @@ Moved the settings panel to a dedicated route and split the API client into its 
 
 ---
 
+## Learning
+
+### C Learning Vault
+
+- **Status**: Active
+- **Latest**: [2026-12-23-changelog-c-roadmap](languages/c/changelogs/2026-12-23-changelog-c-roadmap.md)
+
+#### [1.0.0] - 2026-12-23
+
+##### Added
+
+Phased C roadmap from first principles to large codebases, concept refreshers, ponder question bank, and 17 recall-first module guides covering all 29 C17 standard headers.
+
+### Go Learning Vault
+
+- **Status**: Active
+- **Latest**: [2026-12-07-changelog-go-roadmap](languages/go/changelogs/2026-12-07-changelog-go-roadmap.md)
+
+#### [1.0.0] - 2026-12-07
+
+##### Added
+
+Phased Go-to-System-Design roadmap, concept refreshers, ponder question bank, and 13 recall-first module guides covering all 85 `gobyexample.com` topics.
+
+##### Fixed
+
+The `Golang` and `System Design` QuickLinks on the vault home page.
+
+---
+
 ## Drafts
 
 ### TBD
