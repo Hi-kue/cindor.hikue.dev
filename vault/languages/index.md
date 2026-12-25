@@ -26,6 +26,7 @@ This section houses deep, recall-first language mastery tracks. Rather than stud
 [Start the Go track :lucide-square-function:](go/index.md){ .md-button .md-button--primary }
 
 - [**Go**](go/index.md) — Complete phased curriculum from blank-file fundamentals and 100% `gobyexample.com` coverage through production HTTP/SQL, profiling, and a direct bridge into [System Design](../system-design/index.md).
+- [**C**](c/index.md) — First-principles curriculum from a first program through memory, undefined behavior and POSIX systems programming to working in large codebases.
 
 ## Future Post-Mastery Horizons *(Deferred)*
 
